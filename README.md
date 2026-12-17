@@ -106,8 +106,8 @@ Java (JDK 1.8), NetBeans IDE, JUnit 4.12, json-simple 1.1, Git and GitHub, GitHu
 
 ## References
 - Farrell, J. (2019) *Java Programming*. 9th edn. Boston: Cengage Learning.
-- W3Schools (n.d.) *Java Tutorial*. Available at: https://www.w3schools.com/java/ (Accessed: 17 October 2026).
-- W3Schools (n.d.) *Java Regular Expressions*. Available at: https://www.w3schools.com/java/java_regex.asp (Accessed: 17 October 2026).
+- W3Schools (n.d.) *Java Tutorial*. Available at: https://www.w3schools.com/java/ (Accessed: 17 September 2026).
+- W3Schools (n.d.) *Java Regular Expressions*. Available at: https://www.w3schools.com/java/java_regex.asp (Accessed: 17 September 2026).
 - W3Schools (n.d.) *Java ArrayList*. Available at: https://www.w3schools.com/java/java_arraylist.asp (Accessed: 17 October 2026).
 - W3Schools (n.d.) *Java Create and Write To Files*. Available at: https://www.w3schools.com/java/java_files_create.asp (Accessed: 28 October 2026).
 - json-simple (n.d.) *json-simple library*. Available at: https://github.com/fangyidong/json-simple (Accessed: 03 November 2026).
